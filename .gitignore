@@ -1,0 +1,16 @@
+# Root .gitignore for Social Profile project
+
+# Dependencies
+**/node_modules/
+
+# Expo
+frontend/.expo/
+frontend/dist/
+
+# Environment Variables
+frontend/.env
+backend/.env
+
+# OS Files
+.DS_Store
+Thumbs.db
